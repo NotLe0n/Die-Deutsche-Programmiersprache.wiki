@@ -7,6 +7,6 @@
 
 # Funktionen
 ```
-funktion foo() macht:
+die funktion foo() macht:
   <Anweisungen>.
 ```
