@@ -5,6 +5,12 @@
 - ## Console.WriteLine()
   `schreibeZeile mit x.`
 
+- ## Console.Read()
+  `die Zeichenkette x ist lese.`
+
+- ## Console.ReadLine()
+  `die Zeichenkette x ist leseZeile.`
+
 # Funktionen
 
 - ## Deklarieren
