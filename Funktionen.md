@@ -1,12 +1,29 @@
 # basis funktionen
 - ## Console.Write()
-  `schreibe().`
+  `schreibe mit x.`
 
 - ## Console.WriteLine()
-  `schreibeZeile().`
+  `schreibeZeile mit x.`
 
 # Funktionen
-```
-die funktion foo() macht:
-  <Anweisungen>.
-```
+
+- ## Deklarieren
+  ### ohne parameter
+  ```
+  die funktion foo macht:
+    <Anweisungen>.
+  ```
+  ### mit parameter:
+  ```
+  die funktion bar nimmt die Zahl x, die Zahl y, die Zeichenkette y und macht:
+    <Anweisungen>.
+  ```
+- ## Aufrufen
+  ### ohne parameter
+  ```
+  foo mit x, y und z.
+  ```
+  ### mit parameter:
+  ```
+  foo mit x, y und z.
+  ```
