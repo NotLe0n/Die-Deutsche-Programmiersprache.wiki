@@ -1,3 +1,11 @@
-Willkommen bei der Deutschen Programmiersprache.
+# Willkommen bei der Deutschen Programmiersprache.
 
-Der Syntax ist etwas gewöhnungsbedürftig
+Dies ist eine Witz-Programmiersprache geschrieben von NotLe0n und bafto. 
+###### Der Syntax ist etwas gewöhnungsbedürftig
+***
+
+### Das Wiki ist folgendermaßen strukturiert:
+
+## Eine überschrift zum Thema
+- ### Das C# Äquivalent
+  `wie es in dieser Sprache aussieht`
