@@ -1,0 +1,84 @@
+# Mathematische Operatoren
+- ## =
+  `x ist 2.`
+
+- ## +
+  `x ist 1 plus 1.`
+
+- ## -
+  `x ist 10 minus 1.`
+
+- ## *
+  `x ist 1 mal 1.`
+
+- ## /
+  `x ist 1 durch 1.`
+
+- ## %
+  `x ist 1 modulo 1.`
+
+- ## exponent
+  `x ist 1 hoch 2.`
+
+- ## root
+  `x ist n. wurzel aus 9.`
+
+# Mathematische Funktionen
+- ## Math.PI
+  `x ist Pi.`
+  
+- ## Math.E
+  `x ist e hoch 5.`
+  
+- ## Math.Tau
+  `x ist tau.` 
+  
+- ## Math.Log
+  `x ist ln 2.`
+
+- ## Math.Abs
+  `x ist |-2|.`
+  
+- ## Math.Min
+  `x ist die kleinere zahl von y und z.`
+  
+- ## Math.Max
+  `x ist die größere zahl von y und z.`
+  
+- ## Math.Clamp
+  `x ist zwischen 2 und 4.`
+  
+- ## Math.Truncate
+  `x ist y ohne Kommazahlen.`
+  
+- ## Math.Round
+  `x ist 5.29 auf 1 stelle gerundet.`
+
+- ## Trigonometrische Funktionen
+
+- - ### Math.Sin
+  `x ist der Sinus von 2,4.`
+
+- - ### Math.Cos
+  `x ist der Kosinus von 2,4.`
+
+- - ### Math.Tan
+  `x ist der Tangens von 2,4.`
+
+- - ### Math.Asin
+  `x ist der Arkussinus von 2,4.`
+  
+- - ### Math.Acin
+  `x ist der Arkuskosinus von 2,4.`
+  
+- - ### Math.Atan
+  `x ist der Arkustangens von 2,4.`
+  
+- - ### Math.Sinh
+  `x ist der Hyperbelsinus von 2,4.`
+  
+- - ### Math.Cosh
+  `x ist der Hyperbelkosinus von 2,4.`
+  
+- - ### Math.Tanh
+  `x ist der Hyperbeltangens von 2,4.`
