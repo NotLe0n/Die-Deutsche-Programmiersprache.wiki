@@ -1,1 +1,3 @@
-Welcome to the Die-Deutsche-Programmiersprache wiki!
+Willkommen bei der Deutschen Programmiersprache.
+
+Der Syntax ist etwas gewöhnungsbedürftig
