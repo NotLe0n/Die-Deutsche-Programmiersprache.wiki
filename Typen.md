@@ -1,0 +1,37 @@
+# Typen
+
+### NOTIZ: Es gibt kein null/nil Typ
+
+- ## int
+  `die Zahl x ist 69.`
+
+- ## float
+  `die Fließkommazahl x ist 6,5.`
+
+- ## bool
+  `der Boolean x ist wahr.`
+
+- ## string
+  `die Zeichenkette x ist "abc".`
+
+- ## char
+  `das Zeichen x ist 'd'.`
+
+- ## type[]
+- - ### int[]
+    `die Zahlen x sind [3; 1; 4].`
+
+- - ### float[]
+    `die Fließkommazahlen x sind [6,5; 3,4; 0,0].`
+
+- - ### bool[]
+    `die Boolean x sind [wahr; falsch; wahr].`
+
+- - ### string[]
+    `die Zeichenketten x sind ["hi"; "coole Programmiersprache"; "sedn nuds"].`
+        
+- - ### char[]
+    `die Zeichen x sind ['g'; '⊻'; '3'].`
+
+- - ### indexierung
+    `die Zahl y ist x an der Stelle 3.`
