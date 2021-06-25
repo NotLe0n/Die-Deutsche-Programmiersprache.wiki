@@ -23,6 +23,22 @@
 - ## root
   `x ist n. wurzel aus 9.`
 
+# Bitweise operatoren
+- ## <<
+  `die Zahl x ist y um 1 bit nach links verschoben.`
+  
+- ## >>
+  `die Zahl x ist y um 1 bit nach rechts verschoben.`
+
+- ## & 
+  `die Zahl x ist logisch y und z.`
+
+- ## |
+  `die Zahl x ist logisch y oder z.`
+
+- ## ~
+  `die Zahl x ist logisch nicht y.`
+
 # Mathematische Funktionen
 - ## Math.PI
   `x ist Pi.`
