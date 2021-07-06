@@ -1,13 +1,13 @@
 # Verzweigungen
 - ## if
   ```
-  wenn 4 minus 2 2 ist, dann:
+  wenn 4 minus 2 gleich 2 ist, dann:
       <anweisung>.
   ```
     
 - ## else
   ```
-  wenn 4 minus 2 2 ist, dann:
+  wenn 4 minus 2 gleich 2 ist, dann:
       <anweisung>.
   sonst:
       <anweisung>.
@@ -15,9 +15,9 @@
 
 - ## else if
   ```
-  wenn 4 minus 2 2 ist, dann:
+  wenn 4 minus 2 gleich 2 ist, dann:
       <anweisung>
-  wenn aber 1 plus 1 2 ist, dann:
+  wenn aber 1 plus 1 gleich 2 ist, dann:
       <anweisung>.
   sonst:
       <anweisung>.
@@ -51,7 +51,7 @@
 
 - ## while
   ```
-  solange i 5 ist mache:
+  solange i gleich 5 ist mache:
       <anweisung>.
   ```
 
@@ -59,5 +59,5 @@
   ```
   mache:
       <anweisung>.
-  solange i 5 ist.
+  solange i gleich 5 ist.
   ```
