@@ -21,7 +21,7 @@
   ```
   ### mit parameter:
   ```
-  die funktion bar nimmt die Zahl x, die Zahl y, die Zeichenkette y und macht:
+  die funktion bar nimmt die Zahl x, die Zahl y, die Zeichenkette z und macht:
     <Anweisungen>.
   ```
 - ## Aufrufen
