@@ -17,53 +17,33 @@
             der boolean x ist wahr.
   ```
 
-# Vergleichsoperatoren (existieren nur in der wenn anweisung)
+# Vergleichsoperatoren
 - ## ==
   ```
-  der boolean x ist falsch.
-  ```
-
-  ```
-  wenn i modulo 3 gleich 0 ist, dann:
-      der boolean x ist wahr.
+  der boolean x ist i modulo 3 gleich 0.
   ```
 
 - ## !=
   ```
-  der boolean x ist falsch.
-
-  wenn i modulo 3 ungleich 0 ist, dann:
-      der boolean x ist wahr.
+  der boolean x ist 3 ungleich 0.
   ```
 
 - ## <
   ```
-  der boolean x ist falsch.
-
-  wenn i modulo 3 kleiner als 0 ist, dann:
-     der boolean x ist wahr.
+  der boolean x ist i modulo 3 kleiner als 0.
   ```
 
 - ## >
   ```
-  der boolean x ist falsch.
-
-  wenn i modulo 3 größer als 0 ist, dann:
-      der boolean x ist wahr.
+  der boolean x ist i modulo 3 größer als 0 ist.
   ```
 
 - ## <=
   ```
-  der boolean x ist falsch.
-
-  wenn i modulo 3 kleiner als, oder 0 ist, dann:
-        der boolean x ist wahr.
+  der boolean x ist i modulo 3 kleiner als, oder 0.
   ```
 
 - ## >=
   ```
-  der boolean x ist falsch.
-
-  wenn i modulo 3 größer als, oder 0 ist, dann:
-      der boolean x ist wahr.
+  der boolean x ist 3 größer als, oder 0.
   ```
