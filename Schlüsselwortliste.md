@@ -53,6 +53,8 @@
 
 ***
 
+* gleich
+* ungleich
 * kleiner als
 * größer als
 * kleiner als, oder gleich
