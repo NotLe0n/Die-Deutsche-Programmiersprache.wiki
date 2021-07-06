@@ -32,7 +32,7 @@
   ```
   der boolean x ist falsch.
 
-  wenn i modulo 3 nicht 0 ist, dann:
+  wenn i modulo 3 ungleich 0 ist, dann:
       der boolean x ist wahr.
   ```
 
