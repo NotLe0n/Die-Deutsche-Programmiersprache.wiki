@@ -25,7 +25,7 @@
 
 - ## switch-case
   ```
-  überprüfe x
+  überprüfe x:
     falls 1:
       <anweisung>.
     falls 2:
