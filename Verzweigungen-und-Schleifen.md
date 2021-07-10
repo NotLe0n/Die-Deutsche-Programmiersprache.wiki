@@ -51,7 +51,7 @@
 
 - ## while
   ```
-  solange i gleich 5 ist mache:
+  solange i gleich 5 ist, mache:
       <anweisung>.
   ```
 
