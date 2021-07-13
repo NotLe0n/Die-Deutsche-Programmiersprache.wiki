@@ -21,7 +21,7 @@
   `x ist 1 hoch 2.`
 
 - ## root
-  `x ist n. wurzel aus 9.`
+  `x ist n. wurzel von 9.`
 
 # Bitweise operatoren
 - ## <<
