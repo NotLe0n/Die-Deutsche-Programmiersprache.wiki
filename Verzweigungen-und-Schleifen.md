@@ -23,19 +23,6 @@
       <anweisung>.
   ```
 
-- ## switch-case
-  ```
-  überprüfe x:
-    falls 1:
-      <anweisung>.
-    falls 2:
-      <anweisung>.
-    falls 3:
-      <anweisung>.
-    sonst:
-      <anweisung>.
-  ```
-
 # Schleifen
 - ## for
   Alle werte sind inklusiv.
