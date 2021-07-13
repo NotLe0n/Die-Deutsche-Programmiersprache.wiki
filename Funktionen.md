@@ -16,20 +16,27 @@
 - ## Deklarieren
   ### ohne parameter
   ```
-  die funktion foo macht:
+  die funktion foo() macht:
     <Anweisungen>.
   ```
   ### mit parameter:
   ```
-  die funktion bar nimmt die Zahl x, die Zahl y, die Zeichenkette z und macht:
-    <Anweisungen>.
+  die funktion foo(Zahl x, Zeichenkette y, Boolean z) macht:
+    <anweisung>
   ```
-- ## Aufrufen ?
+  ### mit Rückgabewert
+  ```
+  die funktion foo() vom Typ Zahl macht:
+    <Anweisungen>.
+    gib 2 zurück.
+  ```
+
+- ## Aufrufen
   ### ohne parameter
   ```
-  foo
+  foo().
   ```
   ### mit parameter:
   ```
-  foo mit x, y und z.
+  foo(x, y, z).
   ```
