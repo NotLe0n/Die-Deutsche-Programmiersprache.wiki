@@ -5,16 +5,14 @@
 * dann
 * sonst
 * wenn aber
-* überprüfe
-* falls
 * für jede
 * solange
 * mache
 * mit
 * funktion
 * macht
-* nimmt
-* zurückgeben
+* zurück
+* gib
 
 ***
 
