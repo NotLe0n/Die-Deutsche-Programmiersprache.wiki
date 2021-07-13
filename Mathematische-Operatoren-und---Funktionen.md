@@ -84,7 +84,7 @@
 - - ### Math.Asin
   `x ist der Arkussinus von 2,4.`
   
-- - ### Math.Acin
+- - ### Math.Acos
   `x ist der Arkuskosinus von 2,4.`
   
 - - ### Math.Atan
