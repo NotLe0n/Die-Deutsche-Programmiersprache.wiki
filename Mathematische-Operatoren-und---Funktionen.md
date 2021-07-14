@@ -56,7 +56,7 @@
   `x ist ln 2.`
 
 - ## Math.Abs
-  `x ist |-2|.`
+  `x ist Absolutwert -2.`
   
 - ## Math.Min
   `x ist die kleinere zahl von y und z.`
