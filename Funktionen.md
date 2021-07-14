@@ -1,15 +1,18 @@
 # basis funktionen
 - ## Console.Write()
-  `schreibe mit x.`
+  `schreibe(x).`
 
 - ## Console.WriteLine()
-  `schreibeZeile mit x.`
+  `schreibeZeile(x).`
 
 - ## Console.Read()
-  `die Zeichenkette x ist lese.`
+  `die Zeichenkette x ist lese().`
 
 - ## Console.ReadLine()
-  `die Zeichenkette x ist leseZeile.`
+  `die Zeichenkette x ist leseZeile().`
+
+- ## (DateTime.UtcNow - Process.GetCurrentProcess().StartTime.ToUniversalTime()).TotalMilliseconds / 1000.0
+  `die Fließkommazahl x ist clock().`
 
 # Funktionen
 
