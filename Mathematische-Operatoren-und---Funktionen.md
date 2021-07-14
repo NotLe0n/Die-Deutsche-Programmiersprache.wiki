@@ -33,6 +33,9 @@
 - ## & 
   `die Zahl x ist logisch y und z.`
 
+- ## ^
+  `die Zahl x ist logisch y kontra z.`
+
 - ## |
   `die Zahl x ist logisch y oder z.`
 
