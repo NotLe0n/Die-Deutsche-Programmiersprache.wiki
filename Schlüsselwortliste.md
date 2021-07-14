@@ -8,7 +8,6 @@
 * für jede
 * solange
 * mache
-* mit
 * funktion
 * macht
 * zurück
@@ -42,7 +41,7 @@
 * durch
 * modulo
 * hoch
-* n. wurzel aus
+* n. wurzel von
 * um n bit nach links verschoben
 * um n bit nach rechts verschoben
 * logisch y und x
