@@ -19,17 +19,17 @@
 - ## Deklarieren
   ### ohne parameter
   ```
-  die funktion foo() macht:
+  die Funktion foo() macht:
     <Anweisungen>.
   ```
   ### mit parameter:
   ```
-  die funktion foo(Zahl x, Zeichenkette y, Boolean z) macht:
+  die Funktion foo(Zahl x, Zeichenkette y, Boolean z) macht:
     <anweisung>
   ```
   ### mit Rückgabewert
   ```
-  die funktion foo() vom Typ Zahl macht:
+  die Funktion foo() vom Typ Zahl macht:
     <Anweisungen>.
     gib 2 zurück.
   ```
