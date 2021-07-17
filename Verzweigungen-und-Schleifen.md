@@ -25,7 +25,7 @@
 
 # Schleifen
 - ## for
-  Alle werte sind inklusiv.
+  Alle argumente sind inklusiv.
   ### Hochzählende
   ```
   für jede Zahl i von 1 bis 100, mache:
