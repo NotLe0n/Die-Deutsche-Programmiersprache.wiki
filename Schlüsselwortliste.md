@@ -63,7 +63,7 @@
 * e
 * tau
 * ln
-* |n|
+* Betrag
 * die kleinere zahl von y und x
 * die größere zahl von y und z
 * zwischen y und x
