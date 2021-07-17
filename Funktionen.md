@@ -14,6 +14,9 @@
 - ## (DateTime.UtcNow - Process.GetCurrentProcess().StartTime.ToUniversalTime()).TotalMilliseconds / 1000.0
   `die Fließkommazahl x ist clock().`
 
+- ## Casting
+  `zuZahl(x).`, `zuFließkommazahl(x).`, `zuZeichen(x).`, `zuZeichenkette(x).`, `zuBoolean(x).`
+
 # Funktionen
 
 - ## Deklarieren
