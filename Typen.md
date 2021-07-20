@@ -22,7 +22,7 @@
     `die Zahlen x sind [3; 1; 4].`
 
 - - ### float[]
-    `die Fließkommazahlen x sind [6,5; 3,4; 0,0].`
+    `die Kommazahlen x sind [6,5; 3,4; 0,0].`
 
 - - ### bool[]
     `die Boolean x sind [wahr; falsch; wahr].`
