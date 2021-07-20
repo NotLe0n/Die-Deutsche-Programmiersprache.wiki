@@ -21,7 +21,7 @@
 * die Zeichenkette
 * das Zeichen
 * die Zahlen
-* die Fließkommazahlen
+* die Kommazahlen
 * die Boolean
 * die Zeichenketten
 * die Zeichen
