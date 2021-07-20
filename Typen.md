@@ -6,7 +6,7 @@
   `die Zahl x ist 69.`
 
 - ## float
-  `die Fließkommazahl x ist 6,5.`
+  `die Kommazahl x ist 6,5.`
 
 - ## bool
   `der Boolean x ist wahr.`
