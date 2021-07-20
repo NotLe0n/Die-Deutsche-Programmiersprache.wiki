@@ -12,10 +12,10 @@
   `die Zeichenkette x ist leseZeile().`
 
 - ## (DateTime.UtcNow - Process.GetCurrentProcess().StartTime.ToUniversalTime()).TotalMilliseconds / 1000.0
-  `die Fließkommazahl x ist clock().`
+  `die Kommazahl x ist clock().`
 
 - ## Casting
-  `zuZahl(x).`, `zuFließkommazahl(x).`, `zuZeichen(x).`, `zuZeichenkette(x).`, `zuBoolean(x).`
+  `zuZahl(x).`, `zuKommazahl(x).`, `zuZeichen(x).`, `zuZeichenkette(x).`, `zuBoolean(x).`
 
 # Funktionen
 
