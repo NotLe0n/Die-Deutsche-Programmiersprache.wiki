@@ -10,6 +10,7 @@
 
 - ## bool
   `der Boolean x ist wahr.`
+  `der Boolean x ist wahr wenn x größer als 2 ist.`
 
 - ## string
   `die Zeichenkette x ist "abc".`
