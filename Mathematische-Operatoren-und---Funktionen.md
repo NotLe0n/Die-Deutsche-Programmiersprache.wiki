@@ -56,22 +56,28 @@
   `x ist ln 2.`
 
 - ## Math.Abs
-  `x ist der Betrag von -2.`
+  `x ist Betrag von -2.`
   
 - ## Math.Min
-  `x ist die kleinere zahl von y und z.`
+  `x ist Min(y, z).`
   
 - ## Math.Max
-  `x ist die größere zahl von y und z.`
+  `x ist Max(y, z).`
   
 - ## Math.Clamp
-  `x ist zwischen 2 und 4.`
+  `x ist Clamp(y, 2, 4).`
   
 - ## Math.Truncate
-  `x ist y ohne Kommazahlen.`
+  `x ist Trunkiert(x).`
   
 - ## Math.Round
-  `x ist 5.29 auf 1 stelle gerundet.`
+  `x ist Rund(x, 1).`
+
+- ## Math.Ceiling
+  `x ist Decke(x).`
+
+- ## Math.Floor
+  `x ist Boden(x).`
 
 - ## Trigonometrische Funktionen
 
