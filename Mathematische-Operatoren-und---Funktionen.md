@@ -44,13 +44,16 @@
 
 # Mathematische Funktionen
 - ## Math.PI
-  `x ist Pi.`
+  `x ist pi.`
   
 - ## Math.E
   `x ist e hoch 5.`
   
 - ## Math.Tau
   `x ist tau.` 
+
+- ## (1 + Math.Sqrt(5) / 2); oder 1,6180339887
+  `x ist phi.` 
   
 - ## Math.Log
   `x ist ln 2.`
