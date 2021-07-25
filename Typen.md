@@ -11,7 +11,7 @@
 
 - ## bool
   `der Boolean x ist wahr.`\
-  `der Boolean x ist wahr wenn y größer als 2 ist.`
+  `der Boolean x ist wahr wenn y größer als 2 ist.`\
   `der Boolean x ist falsch wenn y größer als 2 ist.`
 
 - ## string
