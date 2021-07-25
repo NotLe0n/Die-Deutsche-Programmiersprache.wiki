@@ -8,7 +8,7 @@
 * für jede
 * solange
 * mache
-* funktion
+* Funktion
 * macht
 * zurück
 * gib
@@ -16,7 +16,7 @@
 ***
 
 * die Zahl
-* die Fließkommazahl
+* die Kommazahl
 * der Boolean
 * die Zeichenkette
 * das Zeichen
@@ -54,21 +54,16 @@
 * ungleich
 * kleiner als
 * größer als
-* kleiner als, oder gleich
-* größer als, oder gleich
+* kleiner als, oder
+* größer als, oder
 
 ***
 
-* Pi
+* pi
 * e
 * tau
 * ln
 * Betrag
-* die kleinere zahl von y und x
-* die größere zahl von y und z
-* zwischen y und x
-* ohne Kommazahlen
-* auf n stelle gerundet
 * der Sinus von n
 * der Kosinus von n
 * der Tangens von n
