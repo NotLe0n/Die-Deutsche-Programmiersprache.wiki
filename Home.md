@@ -1,7 +1,7 @@
 # Willkommen bei der Deutschen Programmiersprache.
 
 Dies ist eine Witz-Programmiersprache geschrieben von NotLe0n und bafto. 
-###### Der Syntax ist etwas gewöhnungsbedürftig
+###### Die Syntax ist etwas gewöhnungsbedürftig
 ***
 
 ### Das Wiki ist folgendermaßen strukturiert:
