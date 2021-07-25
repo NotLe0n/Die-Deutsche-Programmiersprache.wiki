@@ -1,3 +1,3 @@
 # Kommentare
 - `// das ist ein Kommentar!`
-- `/* das ist ein mehrzeiliges Kommentar! */`
+- `/* das ist ein mehrzeiliger Kommentar! */`
