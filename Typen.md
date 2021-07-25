@@ -7,6 +7,7 @@
 
 - ## float
   `die Kommazahl x ist 6,5.`
+  ###### Achtung! Der Dezimaltrennzeichen ist kein Punkt, sondern ein Komma!
 
 - ## bool
   `der Boolean x ist wahr.`\
