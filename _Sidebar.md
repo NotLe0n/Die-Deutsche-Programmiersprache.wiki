@@ -1,9 +1,8 @@
-<p align="center">DDP</p>
+<h2 align="center">DDP</h2>
 
-___
+<hr>
 <p align="center"><img src="https://i.imgur.com/7mp5gxM.png" width="128" height="128" alt="ddpicon"></img></p>
-
-___
+<hr>
 
 - [Home](Home)
 - [Beispiele](Beispiele)
