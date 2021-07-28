@@ -30,5 +30,5 @@ Tschüss Welt!
 ```
 
 ## Man kann auch Dateien die sich in Über-/Unterverzeichnissen befinden einbinden:
-`binde "./test" ein`\
-`binde "test Ordner/test" ein`
+`binde "../test" ein`\
+`binde "Ordner/test" ein`
