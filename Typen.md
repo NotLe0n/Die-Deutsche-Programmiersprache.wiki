@@ -28,7 +28,7 @@
     `die Kommazahlen x sind [6,5; 3,4; 0,0].`
 
 - - ### bool[]
-    `die Boolean x sind [wahr; falsch; wahr].`
+    `die Booleans x sind [wahr; falsch; wahr].`
 
 - - ### string[]
     `die Zeichenketten x sind ["hi"; "coole Programmiersprache"; "sedn nuds"].`
