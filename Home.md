@@ -6,6 +6,6 @@ Dies ist eine Witz-Programmiersprache geschrieben von NotLe0n und bafto.
 
 ### Das Wiki ist folgendermaßen strukturiert:
 
-## Eine überschrift zum Thema
-- ### Das C# Äquivalent
-  `wie es in dieser Sprache aussieht`
+>## Eine überschrift zum Thema
+>- ### Das C# Äquivalent
+>  `wie es in dieser Sprache aussieht`
