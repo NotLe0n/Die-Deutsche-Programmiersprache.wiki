@@ -15,10 +15,10 @@
   `der Boolean x ist falsch wenn y größer als 2 ist.`
 
 - ## string
-  `die Zeichenkette x ist "abc".`
+  `der Text x ist "abc".`
 
 - ## char
-  `das Zeichen x ist 'd'.`
+  `der Buchstabe x ist 'd'.`
 
 - ## type[]
 - - ### int[]
@@ -31,10 +31,10 @@
     `die Booleans x sind [wahr; falsch; wahr].`
 
 - - ### string[]
-    `die Zeichenketten x sind ["hi"; "coole Programmiersprache"; "sedn nuds"].`
+    `die Texte x sind ["hi"; "coole Programmiersprache"; "sedn nuds"].`
         
 - - ### char[]
-    `die Zeichen x sind ['g'; '⊻'; '3'].`
+    `die Buchstaben x sind ['g'; '⊻'; '3'].`
 
 - - ### indexierung
     `die Zahl y ist x an der Stelle 3.`
