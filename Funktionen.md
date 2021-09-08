@@ -14,8 +14,8 @@
 - ## (DateTime.UtcNow - Process.GetCurrentProcess().StartTime.ToUniversalTime()).TotalMilliseconds / 1000.0
   `die Kommazahl x ist clock().`
 
-- ## Casting
-  `zuZahl(x).`, `zuKommazahl(x).`, `zuZeichen(x).`, `zuZeichenkette(x).`, `zuBoolean(x).`
+- ## array.Length
+  `die Zahl x ist Länge([2; 4]). // 2`
 
 # Funktionen
 
