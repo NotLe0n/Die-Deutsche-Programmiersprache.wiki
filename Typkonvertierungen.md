@@ -22,7 +22,7 @@ die Zahl x ist zuZahl('E'). //x ist 69. Buchstaben werden zu der ihnen entsprech
 die Zahl x ist zuZahl(wahr). //x ist 1
 die Zahl x ist zuZahl(falsch). //x ist 0
 die Zahl x ist zuZahl("420"). //x ist 420. Wenn der Text nicht in eine Zahl umgewandelt werden kann (z.B. "hi") gibt es einen Laufzeitfehler
-die Zahl x ist zuZahl(["amogus"; "Hallo"; "Hurensohn"]). //x ist 3. Arrays werden zu ihrer Länge.  Das gilt für Arrays jeden Typs.
+die Zahl x ist zuZahl(["amogus"; "Hallo"]). //x ist 2. Arrays werden zu ihrer Länge.  Das gilt für Arrays jeden Typs.
 </pre>  
 
 - ## zuKommazahl
@@ -33,7 +33,7 @@ die Kommazahl x ist zuKommazahl('E'). //x ist 69,0. Buchstaben werden zu der ihn
 die Kommazahl x ist zuKommazahl(wahr). //x ist 1,0
 die Kommazahl x ist zuKommazahl(falsch). //x ist 0,0
 die Kommazahl x ist zuKommazahl("420,69"). //x ist 420,69. Wenn der Text nicht in eine Kommazahl umgewandelt werden kann (z.B. "amogus") gibt es einen Laufzeitfehler
-die Kommazahl x ist zuKommazahl(["amogus"; "Hallo"; "Hurensohn"]). //x ist 3,0. Arrays werden zu ihrer Länge.  Das gilt für Arrays jeden Typs.
+die Kommazahl x ist zuKommazahl(["amogus"; "Hallo"]). //x ist 2,0. Arrays werden zu ihrer Länge.  Das gilt für Arrays jeden Typs.
 </pre>  
 
 - ## zuBoolean
