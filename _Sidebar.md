@@ -11,5 +11,6 @@
 - [Bool'sche- und Vergleichs Operatoren](Bool'sche--und-Vergleichs-Operatoren)
 - [Verzweigungen und Schleifen](Verzweigungen-und-Schleifen)
 - [Funktionen](Funktionen)
+- [Typkonvertierungen](https://github.com/NotLe0n/Die-Deutsche-Programmiersprache/wiki/Typkonvertierungen)
 - [Stringmanipulation](Stringmanipulation)
 - [Sonstiges](Sonstiges)
