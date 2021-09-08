@@ -64,5 +64,5 @@ der Text x ist zuText('E'). //x ist "E"
 der Text x ist zuText(wahr). //x ist "wahr". Es macht Sinn, egal was manche einem erzählen wollen (Ich sehe dich an, Leon!)
 der Text x ist zuText(falsch). //x ist "falsch".
 der Text x ist zuText("Hallo"). //x ist "Hallo". Text zu Text ändert nichts
-der Text x ist zuText(["amogus"; "Hallo"; "Hurensohn"]). //x ist "["amogus"; "Hallo"; "Hurensohn"]". Das gilt für Arrays jeden Typs.
+der Text x ist zuText(["amogus"; "Hallo"]). //x ist "["amogus"; "Hallo"]". Das gilt für Arrays jeden Typs.
 </pre>
