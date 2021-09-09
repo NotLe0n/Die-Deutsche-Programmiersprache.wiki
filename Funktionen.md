@@ -6,10 +6,10 @@
   `schreibeZeile(x).`
 
 - ## Console.Read()
-  `die Zeichenkette x ist lese().`
+  `der Text x ist lese().`
 
 - ## Console.ReadLine()
-  `die Zeichenkette x ist leseZeile().`
+  `der Text x ist leseZeile().`
 
 - ## (DateTime.UtcNow - Process.GetCurrentProcess().StartTime.ToUniversalTime()).TotalMilliseconds / 1000.0
   `die Kommazahl x ist clock().`
@@ -30,7 +30,7 @@
   ```
   ### mit parameter:
   ```
-  die Funktion foo(Zahl x, Zeichenkette y, Boolean z) macht:
+  die Funktion foo(Zahl x, Text y, Boolean z) macht:
     <anweisung>
   ```
   ### mit Rückgabewert
