@@ -17,6 +17,9 @@
 - ## array.Length
   `die Zahl x ist Länge([2; 4]). // 2`
 
+- ## Thread.Sleep((int)(x * 1000));
+  `warte(1,0).`
+
 # Funktionen
 
 - ## Deklarieren
