@@ -22,13 +22,13 @@ lese().
 # Consolen Eingabe
 ```
 schreibeZeile("Wie heißt du?").
-die Zeichenkette Name ist leseZeile().
+der Text Name ist leseZeile().
 
 schreibeZeile("Wie alt bist du?").
-die Zeichenkette Alter ist leseZeile().
+der Text Alter ist leseZeile().
 
 schreibeZeile("Was ist deine Lieblingsfarbe?").
-die Zeichenkette Lieblingsfarbe ist leseZeile().
+der Text Lieblingsfarbe ist leseZeile().
 
 schreibeZeile("____PROFIL____").
 schreibeZeile(Name).
@@ -84,8 +84,8 @@ lese().
 # Netzwerk-Adresse ausrechnen
 ```
 // _________________________ DDP ____________________________ // ________________________ C# ______________________
-die Zeichenketten eingang1 sind Spalten(leseZeile(), '.').    // string eingang1 = Console.ReadLine().Split('.');
-die Zeichenketten eingang2 sind Spalten(leseZeile(), '.').    // string eingang2 = Console.ReadLine().Split('.');
+die Texte eingang1 sind Spalten(leseZeile(), '.').            // string eingang1 = Console.ReadLine().Split('.');
+die Texte eingang2 sind Spalten(leseZeile(), '.').            // string eingang2 = Console.ReadLine().Split('.');
 
 für jede Zahl i von 0 bis Länge(eingang1) minus 1, mache:     // for (int i = 0; i <= eingang1.Length - 1; i++) {
     die Zahl ip ist zuZahl(eingang1 an der Stelle i).         //   int ip = int.Parse(eingang1[i], NumberStyles.Integer, new CultureInfo("de-DE"));
