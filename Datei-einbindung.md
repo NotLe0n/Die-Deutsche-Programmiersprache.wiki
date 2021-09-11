@@ -1,4 +1,4 @@
-### Mit dem Syntax `binde <Zeichenkette> ein` kannst du mehrere Dateien in einem Projekt benutzen.
+### Mit dem Syntax `binde <Text> ein` kannst du mehrere Dateien in einem Projekt benutzen.
 #### Dabei ist das Verzeichnis indem sich die ausgeführte Datei befindet, das Stammverzeichnis.
 
 ## Beispiel:
