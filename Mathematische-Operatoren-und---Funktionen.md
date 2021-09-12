@@ -86,28 +86,28 @@
 - ## Trigonometrische Funktionen
 
 - - ### Math.Sin
-  `x ist der Sinus von 2,4.`
+  `x ist Sinus von 2,4.`
 
 - - ### Math.Cos
-  `x ist der Kosinus von 2,4.`
+  `x ist Kosinus von 2,4.`
 
 - - ### Math.Tan
-  `x ist der Tangens von 2,4.`
+  `x ist Tangens von 2,4.`
 
 - - ### Math.Asin
-  `x ist der Arkussinus von 2,4.`
+  `x ist Arkussinus von 2,4.`
   
 - - ### Math.Acos
-  `x ist der Arkuskosinus von 2,4.`
+  `x ist Arkuskosinus von 2,4.`
   
 - - ### Math.Atan
-  `x ist der Arkustangens von 2,4.`
+  `x ist Arkustangens von 2,4.`
   
 - - ### Math.Sinh
-  `x ist der Hyperbelsinus von 2,4.`
+  `x ist Hyperbelsinus von 2,4.`
   
 - - ### Math.Cosh
-  `x ist der Hyperbelkosinus von 2,4.`
+  `x ist Hyperbelkosinus von 2,4.`
   
 - - ### Math.Tanh
-  `x ist der Hyperbeltangens von 2,4.`
+  `x ist Hyperbeltangens von 2,4.`
