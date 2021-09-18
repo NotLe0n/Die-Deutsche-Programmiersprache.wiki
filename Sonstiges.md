@@ -1,3 +1,11 @@
+# Escape-Sequenzen
+- `\n` => neue Zeile
+- `\t` => Tabulator
+- `\r` => Wagenrücklauf
+- `\"` => Anführungszeichen
+- `\'` => Apostroph
+- `\\` => Umgekehrter Schrägstrich
+
 # Anweisungsterminator
 Anweisungen werden mit einem Punkt (`.`) terminiert, außer nach dem Wurzelexponent bei dem `wurzel` operator.
 
