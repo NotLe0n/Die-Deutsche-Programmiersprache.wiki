@@ -1,5 +1,7 @@
 # Strukturen
 Die Deutsche Programmiersprache unterstützt simple Benutzerdefinierte Strukturen um Daten sinnvoll zusammenzufassen.
+Eine Struktur ist einfach eine Sammlung von Variablen deren Gesamtheit ein Name gegeben wurde.
+Die einzelnen Variablen der Struktur nennt man "Felder".
 
 Eine Strukturdefinition sieht so aus:
 ```
@@ -7,6 +9,7 @@ die Struktur Vektor2 beschreibt:
     Zahl x ist 0,
     Zahl y ist 0
 ```
+Diese Struktur beschreibt eine Zusammenfassung von 2 Zahlen (den Feldern), welche nun zusammen "Vektor2" genannt werden.
 Die einzelnen Felder einer Strukturdefinition werden durch Kommas getrennt.
 Sobald kein Komma mehr folgt oder die Einrückung wieder niedriger wird endet die Strukturdefinition.
 Nach dem letzten Feld darf kein Komma folgen.
@@ -53,4 +56,23 @@ die Struktur Vektor2 beschreibt:
 Wenn man Arrays aus Strukturen erstellen möchte verwendet man einfach den Plural:
 ```
 die Vektor Strukturen vektoren sind [Vektor2{}; Vektor2{x: 69}].
+```
+
+Um auf Felder von Strukturen zuzugreifen die sich in einem Array befinden geht man so vor:
+```
+die Vektor Strukturen vektoren sind [Vektor2{}; Vektor2{}].
+schreibeZeile(vektoren). //Ausgabe: [{x: 0; y: 0}; {x: 0; y: 0}]
+x von vektoren an der Stelle 0 ist 1.
+schreibeZeile(vektoren). //Ausgabe: [{x: 1; y: 0}; {x: 0; y: 0}]
+```
+
+Wenn man auf ein Feld, welches ein Array ist zugreifen möchte, dann geht man so vor:
+```
+die Struktur HatArray beschreibt:
+    Zahlen array sind [1; 2; 3]
+
+die HatArray Struktur s ist HatArray{}.
+schreibeZeile(array von s). //Ausgabe: [1; 2; 3]
+(array von s) an der Stelle 0 ist 5.
+schreibeZeile(array von s). //Ausgabe: [5; 2; 3]
 ```
