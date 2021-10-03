@@ -8,7 +8,7 @@ die Struktur Vektor2 beschreibt:
     Zahl y ist 0
 ```
 Die einzelnen Felder einer Strukturdefinition werden durch Kommas getrennt.
-Sobald kein Komma mehr folgt oder die Einrückung wieder niedriger wird endet die Strukturdefinition.
+Sobald kein Komma mehr folgt und die Einrückung wieder niedriger wird endet die Strukturdefinition.
 Artikel sind nicht nötig, jedoch ein Standardwert für jedes Feld.
 
 Ein Strukturliteral sieht so aus:
