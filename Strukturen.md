@@ -58,7 +58,7 @@ Wenn man Arrays aus Strukturen erstellen möchte verwendet man einfach den Plura
 die Vektor Strukturen vektoren sind [Vektor2{}; Vektor2{x: 69}].
 ```
 
-Um auf Felder von Strukturen zuzugreifen die sich in einem Array befinden geht man so vor:
+Um auf Felder von Strukturen zuzugreifen, die sich in einem Array befinden geht man so vor:
 ```
 die Vektor Strukturen vektoren sind [Vektor2{}; Vektor2{}].
 schreibeZeile(vektoren). //Ausgabe: [{x: 0; y: 0}; {x: 0; y: 0}]
