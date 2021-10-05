@@ -9,6 +9,9 @@
 # Anweisungsterminator
 Anweisungen werden mit einem Punkt (`.`) terminiert, außer nach dem Wurzelexponent bei dem `wurzel` operator.
 
+# Umlaute und Eszett
+Umlaute (ä, ö, ü) und das Eszett (ß) kann man auch folgendermaßen schreiben: ae, oe, ue, ss.
+
 # Kommentare
 - `// das ist ein Kommentar!`
 - `/* das ist ein mehrzeiliger Kommentar! */`
