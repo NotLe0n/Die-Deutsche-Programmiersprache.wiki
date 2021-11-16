@@ -13,7 +13,7 @@ schreibeZeile("test").
 
 ###### Beispiel/test2.ddp
 ```
-binde "test1" ein
+binde "test1" ein.
 
 foo().
 schreibeZeile("Tschüss Welt!").
