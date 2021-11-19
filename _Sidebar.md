@@ -14,4 +14,6 @@
 - [Strukturen](Strukturen)
 - [Typkonvertierungen](Typkonvertierungen)
 - [Stringmanipulation](Stringmanipulation)
+- [Datei IO](Datei-IO)
+- [Datei einbindung](Datei-einbindung)
 - [Sonstiges](Sonstiges)
