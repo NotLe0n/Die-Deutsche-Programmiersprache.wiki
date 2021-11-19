@@ -1,5 +1,11 @@
 # Typen
 
+## Variablen Deklaration
+Durch die Variablen Deklaration können Werte gespeichert und durch ihren Namen manipuliert und zurückgegeben werden.
+Eine Variablen Deklaration sieht so aus:
+
+`<Artikel> <Typname> <Variablen Name> ist <Wert>.`
+
 ## Einfache Datentypen
 
 | Artikel | Typname | Wertebereich | Beispiel |
