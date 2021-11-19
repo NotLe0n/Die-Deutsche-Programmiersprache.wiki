@@ -1,113 +1,61 @@
 # Mathematische Operatoren
-- ## =
-  `x ist 2.`
 
-- ## +
-  `x ist 1 plus 1.`
+## Grundrechenoperatoren
+| Operator | Bedeutung | Beispiel |
+| -------- | --------- | -------- |
+| `plus` | Addition<br>Text Konkatenation | `num plus 1.`<br>`str plus "hi".` |
+| `minus` | Subtraktion | `num minus 1.` |
+| `mal` | Multiplikation | `num mal 2.` |
+| `durch` | Division | `num durch 2.` |
+| `modulo` | Rest | `num modulo 4.` |
+| `hoch` | Potenz | `num hoch 2.` |
+| `wurzel von` | Wurzelziehen | `2. Wurzel von num.` |
+| `ln` | Natürlicher Logarithmus | `ln num.` |
+| `Betrag von` | Betrag/Absolutwert/abs | `Betrag von num.` 
 
-- ## -
-  `x ist 10 minus 1.`
+## Bitweise operatoren
+| Operator | Bedeutung | Beispiel |
+| -------- | --------- | -------- |
+| `nach links verschoben` | Bitshift nach links | `num um 1 bit nach links verschoben.` |
+| `nach rechts verschoben` | Bitshift nach recht | `num um 1 bit nach rechts verschoben.` |
+| `logisch und` | Logische UND Verknüpfung | `logisch num und 5.` |
+| `logisch oder` | Logische ODER Verknüpfung | `logisch num oder 5.` |
+| `logisch kontra` | Logische XOR Verknüpfung | `logisch num kontra 5.` |
+| `logisch nicht` | Logische NICHT Verknüpfung | `logisch nicht num.` |
 
-- ## *
-  `x ist 1 mal 1.`
+## Mathematische Konstante
+| Bezeichnung | Wert |
+| -------- | --------- |
+| pi | 3,141592653589793 |
+| e | 2,718281828459045 |
+| tau | 6,283185307179586 |
+| phi | 1,6180339887 | 
 
-- ## /
-  `x ist 1 durch 1.`
 
-- ## %
-  `x ist 1 modulo 1.`
+## Mathematische Funktionen
 
-- ## exponent
-  `x ist 1 hoch 2.`
+# **ToDo**
 
-- ## root
-  `x ist 2. wurzel von 9.`\
-  `x ist 3. wurzel von 12.`
+| Bezeichnung | Parameter | Rückgabetyp |
+| ----------- | --------- | ----------- |
+| `Min(Zahl a, Zahl b)` | `a`: <br>`b`: | Zahl
+| `Min(Kommazahl a, Kommazahl b)` | `a`: <br>`b`: | Kommazahl
+| `Max(Zahl a, Zahl b)` | `a`: <br>`b`: | Zahl
+| `Max(Kommazahl a, Kommazahl b)` | `a`: <br>`b`:| Kommazahl
+| `Clamp(Zahl a, Zahl b, Zahl c)` | `a`: <br>`b`: <br>`c`:| Zahl
+| `Trunkiert(Kommazahl a)` | `a`: | Kommazahl
+| `Rund(Kommazahl a, Zahl b)` | `a`: <br>`b`:| Kommazahl
+| `Decke(Kommazahl a)` | `a`: | Kommazahl
+| `Boden(Kommazahl a)` | `a`: | Kommazahl
 
-# Bitweise operatoren
-- ## <<
-  `die Zahl x ist y um 1 bit nach links verschoben.`
-  
-- ## >>
-  `die Zahl x ist y um 1 bit nach rechts verschoben.`
 
-- ## & 
-  `die Zahl x ist logisch y und z.`
-
-- ## |
-  `die Zahl x ist logisch y oder z.`
-
-- ## ^
-  `die Zahl x ist logisch y kontra z.`
-
-- ## ~
-  `die Zahl x ist logisch nicht y.`
-
-# Mathematische Funktionen
-- ## Math.PI
-  `x ist pi.`
-  
-- ## Math.E
-  `x ist e hoch 5.`
-  
-- ## Math.Tau
-  `x ist tau.` 
-
-- ## (1 + Math.Sqrt(5) / 2); oder 1,6180339887
-  `x ist phi.` 
-  
-- ## Math.Log
-  `x ist ln 2.`
-
-- ## Math.Abs
-  `x ist Betrag von -2.`
-  
-- ## Math.Min
-  `x ist Min(y, z).`
-  
-- ## Math.Max
-  `x ist Max(y, z).`
-  
-- ## Math.Clamp
-  `x ist Clamp(y, 2, 4).`
-  
-- ## Math.Truncate
-  `x ist Trunkiert(x).`
-  
-- ## Math.Round
-  `x ist Rund(x, 1).`
-
-- ## Math.Ceiling
-  `x ist Decke(x).`
-
-- ## Math.Floor
-  `x ist Boden(x).`
-
-- ## Trigonometrische Funktionen
-
-- - ### Math.Sin
-  `x ist Sinus von 2,4.`
-
-- - ### Math.Cos
-  `x ist Kosinus von 2,4.`
-
-- - ### Math.Tan
-  `x ist Tangens von 2,4.`
-
-- - ### Math.Asin
-  `x ist Arkussinus von 2,4.`
-  
-- - ### Math.Acos
-  `x ist Arkuskosinus von 2,4.`
-  
-- - ### Math.Atan
-  `x ist Arkustangens von 2,4.`
-  
-- - ### Math.Sinh
-  `x ist Hyperbelsinus von 2,4.`
-  
-- - ### Math.Cosh
-  `x ist Hyperbelkosinus von 2,4.`
-  
-- - ### Math.Tanh
-  `x ist Hyperbeltangens von 2,4.`
+## Trigonometrische Funktionen
+- `Sinus von num`
+- `Kosinus von num`
+- `Tangens von num`
+- `Arkussinus von num`
+- `Arkuskosinus von num`
+- `Arkustangens von num`
+- `Hyperbelsinus von num`
+- `Hyperbelkosinus von num`
+- `Hyperbeltangens von num`
