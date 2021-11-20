@@ -34,19 +34,18 @@
 
 ## Mathematische Funktionen
 
-# **ToDo**
-
-| Bezeichnung | Parameter | Rückgabetyp |
-| ----------- | --------- | ----------- |
-| `Min(Zahl a, Zahl b)` | `a`: <br>`b`: | Zahl
-| `Min(Kommazahl a, Kommazahl b)` | `a`: <br>`b`: | Kommazahl
-| `Max(Zahl a, Zahl b)` | `a`: <br>`b`: | Zahl
-| `Max(Kommazahl a, Kommazahl b)` | `a`: <br>`b`:| Kommazahl
-| `Clamp(Zahl a, Zahl b, Zahl c)` | `a`: <br>`b`: <br>`c`:| Zahl
-| `Trunkiert(Kommazahl a)` | `a`: | Kommazahl
-| `Rund(Kommazahl a, Zahl b)` | `a`: <br>`b`:| Kommazahl
-| `Decke(Kommazahl a)` | `a`: | Kommazahl
-| `Boden(Kommazahl a)` | `a`: | Kommazahl
+| Bezeichnung | Parameter | Rückgabetyp | Funktion |
+| ----------- | --------- | ----------- | -------- |
+| `Min(Zahl a, Zahl b)` | `a`: Erste Zahl<br>`b`: Zweite Zahl | Zahl | Gibt die kleinere Zahl zurück. |
+| `Min(Kommazahl a, Kommazahl b)` | `a`: Erste Zahl<br>`b`: Zweite Zahl | Kommazahl | Gibt die kleinere Kommazahl zurück. |
+| `Max(Zahl a, Zahl b)` | `a`: Erste Zahl<br>`b`: Zweite Zahl | Zahl | Gibt die größere Zahl zurück. |
+| `Max(Kommazahl a, Kommazahl b)` | `a`: Erste Zahl<br>`b`: Zweite Zahl | Kommazahl | Gibt die größere Kommazahl zurück. |
+| `Clamp(Zahl a, Zahl b, Zahl c)` | `a`: Eingabe Wert<br>`b`: Der minimale Wert <br>`c`: Der maximale Wert| Zahl | Wenn `a` kleiner als `b` ist wird `b` zurückgegeben.<br>Wenn `a` größer als `c` ist wird `c` zurückgegeben.<br>Wenn `a` zwischen `b` und `c` liegt wird `a` zurückgegeben |
+| `Clamp(Kommazahl a, Kommazahl b, Kommazahl c)` | `a`: Eingabe Wert<br>`b`: Der minimale Wert <br>`c`: Der maximale Wert| Kommazahl | Wenn `a` kleiner als `b` ist wird `b` zurückgegeben.<br>Wenn `a` größer als `c` ist wird `c` zurückgegeben.<br>Wenn `a` zwischen `b` und `c` liegt wird `a` zurückgegeben |
+| `Trunkiert(Kommazahl a)` | `a`: Die Zahl die Trunkiert werden soll| Kommazahl | Entfernt alle Nachkommastellen |
+| `Rund(Kommazahl a, Zahl b)` | `a`: Die Zahl die gerundet werden soll <br>`b`: Auf wie viele Stellen gerudet werden soll| Kommazahl | Rundet die Kommazahl |
+| `Decke(Kommazahl a)` | `a`: Die Zahl die gerundet werden soll | Kommazahl | Rundet die Kommazahl auf |
+| `Boden(Kommazahl a)` | `a`: Die Zahl die gerundet werden soll | Kommazahl | Rundet die Kommazahl ab |
 
 
 ## Trigonometrische Funktionen
