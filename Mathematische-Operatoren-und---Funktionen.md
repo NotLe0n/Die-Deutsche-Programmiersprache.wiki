@@ -3,25 +3,25 @@
 ## Grundrechenoperatoren
 | Operator | Bedeutung | Beispiel |
 | -------- | --------- | -------- |
-| `plus` | Addition<br>Text Konkatenation | `num plus 1.`<br>`str plus "hi".` |
-| `minus` | Subtraktion | `num minus 1.` |
-| `mal` | Multiplikation | `num mal 2.` |
-| `durch` | Division | `num durch 2.` |
-| `modulo` | Rest | `num modulo 4.` |
-| `hoch` | Potenz | `num hoch 2.` |
-| `wurzel von` | Wurzelziehen | `2. Wurzel von num.` |
-| `ln` | Natürlicher Logarithmus | `ln num.` |
-| `Betrag von` | Betrag/Absolutwert/abs | `Betrag von num.` 
+| plus | Addition<br>Text Konkatenation | `num plus 1.`<br>`str plus "hi".` |
+| minus | Subtraktion | `num minus 1.` |
+| mal | Multiplikation | `num mal 2.` |
+| durch | Division | `num durch 2.` |
+| modulo | Rest | `num modulo 4.` |
+| hoch | Potenz | `num hoch 2.` |
+| wurzel von | Wurzelziehen | `2. Wurzel von num.` |
+| ln | Natürlicher Logarithmus | `ln num.` |
+| Betrag von | Betrag/Absolutwert/abs | `Betrag von num.` 
 
 ## Bitweise Operatoren
 | Operator | Bedeutung | Beispiel |
 | -------- | --------- | -------- |
-| `nach links verschoben` | Bitshift nach links | `num um 1 bit nach links verschoben.` |
-| `nach rechts verschoben` | Bitshift nach recht | `num um 1 bit nach rechts verschoben.` |
-| `logisch und` | Logische UND Verknüpfung | `logisch num und 5.` |
-| `logisch oder` | Logische ODER Verknüpfung | `logisch num oder 5.` |
-| `logisch kontra` | Logische XOR Verknüpfung | `logisch num kontra 5.` |
-| `logisch nicht` | Logische NICHT Verknüpfung | `logisch nicht num.` |
+| nach links verschoben | Bitshift nach links | `num um 1 bit nach links verschoben.` |
+| nach rechts verschoben | Bitshift nach recht | `num um 1 bit nach rechts verschoben.` |
+| logisch und | Logische UND Verknüpfung | `logisch num und 5.` |
+| logisch oder | Logische ODER Verknüpfung | `logisch num oder 5.` |
+| logisch kontra | Logische XOR Verknüpfung | `logisch num kontra 5.` |
+| logisch nicht | Logische NICHT Verknüpfung | `logisch nicht num.` |
 
 ## Mathematische Konstanten
 | Bezeichnung | Wert |
