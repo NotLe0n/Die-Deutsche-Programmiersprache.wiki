@@ -18,7 +18,7 @@ Eine Variablen Deklaration sieht so aus:
 
 **Achtung: Das Dezimaltrennzeichen ist kein Punkt, sondern ein Komma!**
 
-**Es gibt kein null/nil Typ**
+**Es gibt keinen null/nil Typ**
 ***
 ## Arrays
 
