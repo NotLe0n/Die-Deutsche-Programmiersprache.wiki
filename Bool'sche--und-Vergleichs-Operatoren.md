@@ -1,46 +1,20 @@
 # Bool'sche Operatoren
-- ## &&
-  ```
-  der Boolean x ist wahr wenn i modulo 3 gleich 0 ist und i modulo 5 gleich 0 ist.
-  ```
 
-- ## ||
-  ```
-  der Boolean x ist wahr wenn i modulo 3 gleich 0 ist oder i modulo 5 gleich 0 ist.
-  ```
+Mithilfe von Bool'schen Operatoren können komplexe Bedingungen ausgedrückt und zusammengefasst werden und z.B. für Schleifen verwendet werden.
 
-- ## !
-  ```
-  der Boolean x ist wahr wenn nicht 3 plus 2 gleich 0 ist und nicht 1 plus 1 gleich 11 ist.
-  ```
+| Operator | Beschreibung | Beispiel | Ergebnis |
+| -------- | ------------ | -------- | -------- |
+| und | Wahr, wenn beide Argumente wahr sind. | `wahr und wahr`<br>`wahr und falsch`<br>`falsch und wahr`<br>`falsch und falsch` | `wahr`<br>`falsch`<br>`falsch`<br>`falsch` |
+| oder | Wahr, wenn eines der Beiden Argumente wahr ist. | `wahr oder wahr`<br>`wahr oder falsch`<br>`falsch oder wahr`<br>`falsch oder falsch` | `wahr`<br>`wahr`<br>`wahr`<br>`falsch` |
+| nicht | Der Wert des Arguments wird umgekehrt. | `nicht wahr` <br>`nicht falsch` | `falsch`<br>`wahr` |
 
 # Vergleichsoperatoren
-- ## ==
-  ```
-  der Boolean x ist wahr wenn i modulo 3 gleich 0 ist.
-  ```
 
-- ## !=
-  ```
-  der Boolean x ist wahr wenn 3 ungleich 0 ist.
-  ```
-
-- ## <
-  ```
-  der Boolean x ist wahr wenn i modulo 3 kleiner als 0 ist.
-  ```
-
-- ## >
-  ```
-  der Boolean x ist wahr wenn i modulo 3 größer als 0 ist.
-  ```
-
-- ## <=
-  ```
-  der Boolean x ist wahr wenn i modulo 3 kleiner als, oder 0 ist.
-  ```
-
-- ## >=
-  ```
-  der Boolean x ist wahr wenn 3 größer als, oder 0 ist.
-  ```
+| Operator | Beschreibung | Beispiel | Ergebnis |
+| -------- | ------------ | -------- | -------- |
+| gleich | Wahr, wenn beide Argumente den gleichen Wert haben. | `1 gleich 1`<br>`1 gleich 2` | `wahr`<br>`falsch` |
+| ungleich | Wahr, wenn die Beiden Argumente verschiedene Werte haben. | `1 ungleich 1`<br>`1 ungleich 2` | `wahr`<br>`falsch` |
+| kleiner als | Wahr, wenn das Linke Argument einen kleineren Wert als das Rechte hat. | `5 kleiner als 10`<br>`30 kleiner als 15` | `wahr`<br>`falsch` |
+| größer als | Wahr, wenn das Linke Argument einen größeren Wert als das Rechte hat. | `7 größer als 3`<br>`5 größer als 8` | `wahr`<br>`falsch` |
+| kleiner als, oder | Wahr, wenn das Linke Argument einen kleineren oder denselben Wert wie das Rechte hat. | `5 kleiner als, oder 10`<br>`30 kleiner als, oder 15`<br>`5 kleiner als, oder 5` | `wahr`<br>`falsch`<br>`wahr` |
+| größer als, oder | Wahr, wenn das Linke Argument einen größeren oder denselben Wert wie das Rechte hat. | `7 größer als, oder 3`<br>`5 größer als, oder 8`<br>`5 größer als, oder 5` | `wahr`<br>`falsch`<br>`wahr` |
