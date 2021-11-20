@@ -13,7 +13,7 @@
 | `ln` | Natürlicher Logarithmus | `ln num.` |
 | `Betrag von` | Betrag/Absolutwert/abs | `Betrag von num.` 
 
-## Bitweise operatoren
+## Bitweise Operatoren
 | Operator | Bedeutung | Beispiel |
 | -------- | --------- | -------- |
 | `nach links verschoben` | Bitshift nach links | `num um 1 bit nach links verschoben.` |
@@ -23,7 +23,7 @@
 | `logisch kontra` | Logische XOR Verknüpfung | `logisch num kontra 5.` |
 | `logisch nicht` | Logische NICHT Verknüpfung | `logisch nicht num.` |
 
-## Mathematische Konstante
+## Mathematische Konstanten
 | Bezeichnung | Wert |
 | -------- | --------- |
 | pi | 3,141592653589793 |
