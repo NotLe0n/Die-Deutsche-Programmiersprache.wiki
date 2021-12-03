@@ -32,3 +32,5 @@ Die Größe eines Arrays wird bei der deklaration festgelegt und kann nicht ver�
 | die | Booleans | `die Booleans x sind [wahr; falsch; wahr].` |
 | die | Texte | `die Texte x sind ["hi"; "coole Programmiersprache"; "foo"].` |
 | die | Buchstaben | `die Buchstaben x sind ['g'; '⊻'; '3'].` |
+
+Man kann auch Arrays mit einer bestimmten Anzahl von Standartwerten initialisieren: `die Zahlen x sind 10 Stück.` (=> [0; 0; 0; 0; 0; 0; 0; 0; 0; 0])
